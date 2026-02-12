@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Qwen 页面总结助手",
+  "version": "1.0.0",
+  "description": "点击图标后提取当前网页正文并调用 Qwen 进行总结。",
+  "action": {
+    "default_title": "用 Qwen 总结当前页面",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://dashscope.aliyuncs.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
