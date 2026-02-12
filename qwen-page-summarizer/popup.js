@@ -3,13 +3,10 @@ const summaryEl = document.getElementById("summary");
 const errorEl = document.getElementById("error");
 const summarizeBtn = document.getElementById("summarizeBtn");
 
-// TODO: 在这里配置你的 Qwen API 信息
-// 注意：把 API Key 放在前端扩展中会有泄露风险，
-// 正式场景建议走你自己的后端服务做代理。
-const QWEN_API_BASE_URL = "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation"; // 示例地址，请按实际接口调整
-const QWEN_API_KEY = "sk-863a434d8dcd449abfdb9941e9b9b7bf"; // 替换为你的真实 key
-const QWEN_MODEL = "deepseek-v3.2"; // 示例模型名，可按需要修改
 
+const QWEN_API_BASE_URL = "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation"; // 示例地址，请按实际接口调整
+const QWEN_API_KEY = ""; // 替换为你的真实 key
+const QWEN_MODEL = "deepseek-v3.2"; 
 async function getActiveTab() {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   return tab;

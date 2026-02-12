@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Qwen 页面总结助手",
+  "name": "页面总结",
   "version": "1.0.0",
-  "description": "点击图标后提取当前网页正文并调用 Qwen 进行总结。",
+  "description": "点击图标后提取当前网页正文并进行总结。",
   "action": {
-    "default_title": "用 Qwen 总结当前页面",
+    "default_title": "总结当前页面",
     "default_popup": "popup.html"
   },
   "permissions": [
